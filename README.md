@@ -18,7 +18,7 @@ Sou desenvolvedor em formação, residente em **Montes Claros - MG**, construind
 | Projeto | Descrição | Stack Principal | Demo |
 | :--- | :--- | :--- | :--- |
 | **[Droma](https://github.com/olucsdn/Droma)** | Sistema financeiro pessoal completo com assistente de IA (Gemini), PWA e Web Push | PHP, MySQL/TiDB, JavaScript, Gemini AI | [Acessar](https://droma-133b.onrender.com) |
-| **[CestaON](https://github.com/olucsdn/CestaON)** | PWA para gestão de feiras e compras com inteligência de preços em tempo real | JavaScript, Node.js, WebSockets, Turso LibSQL | — |
+| **[CestaON](https://github.com/olucsdn/CestaON)** | PWA para gestão de feiras e compras com inteligência de preços em tempo real | JavaScript, Node.js, WebSockets, Turso LibSQL | [Acessar](https://cestaon.onrender.com/) |
 | **[lucsdn](https://github.com/olucsdn/lucsdn)** | Portfólio pessoal desenvolvido do zero | HTML, CSS, JavaScript | — |
 
 ---
