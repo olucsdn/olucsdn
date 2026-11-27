@@ -18,7 +18,7 @@ I'm a developer based in **Montes Claros - MG, Brazil**, building practical full
 | Project | Description | Core Stack | Demo |
 | :--- | :--- | :--- | :--- |
 | **[Droma](https://github.com/olucsdn/Droma)** | Full-featured personal finance system with AI assistant (Gemini), PWA, and Web Push | PHP, MySQL/TiDB, JavaScript, Gemini AI | [Live](https://droma-133b.onrender.com) |
-| **[CestaON](https://github.com/olucsdn/CestaON)** | Grocery & market PWA with real-time price intelligence | JavaScript, Node.js, WebSockets, Turso LibSQL | — |
+| **[CestaON](https://github.com/olucsdn/CestaON)** | Grocery & market PWA with real-time price intelligence | JavaScript, Node.js, WebSockets, Turso LibSQL | [Live](https://cestaon.onrender.com/) |
 | **[lucsdn](https://github.com/olucsdn/lucsdn)** | Personal portfolio built from scratch | HTML, CSS, JavaScript | — |
 
 ---
