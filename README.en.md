@@ -19,10 +19,6 @@ I'm a developer based in **Montes Claros - MG, Brazil**, building practical full
 | :--- | :--- | :--- | :--- |
 | **[Droma](https://github.com/olucsdn/Droma)** | Full-featured personal finance system with AI assistant (Gemini), PWA, and Web Push | PHP, MySQL/TiDB, JavaScript, Gemini AI | [Live](https://droma-133b.onrender.com) |
 | **[CestaON](https://github.com/olucsdn/CestaON)** | Grocery & market PWA with real-time price intelligence | JavaScript, Node.js, WebSockets, Turso LibSQL | — |
-| **[LuquitasGym](https://github.com/olucsdn/LuquitasGym)** | Scalable web app for workout tracking and progression | JavaScript, Vercel | [Live](https://luquitasgym.vercel.app) |
-| **[barber-video](https://github.com/olucsdn/barber-video)** | Barbershop website with video hero, interactive gallery, and booking | HTML, Tailwind CSS, Vite | [Live](https://barber-video.vercel.app) |
-| **[2.5d](https://github.com/olucsdn/2.5d)** | Engine and guide for 2.5D (pseudo-3D) web effects using LERP physics and FLIP transitions | JavaScript, CSS | — |
-| **[GymProgram](https://github.com/olucsdn/GymProgram)** | Object-oriented system for student registration and gym membership plans | Java | — |
 | **[lucsdn](https://github.com/olucsdn/lucsdn)** | Personal portfolio built from scratch | HTML, CSS, JavaScript | — |
 
 ---
