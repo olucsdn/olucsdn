@@ -19,10 +19,6 @@ Sou desenvolvedor em formação, residente em **Montes Claros - MG**, construind
 | :--- | :--- | :--- | :--- |
 | **[Droma](https://github.com/olucsdn/Droma)** | Sistema financeiro pessoal completo com assistente de IA (Gemini), PWA e Web Push | PHP, MySQL/TiDB, JavaScript, Gemini AI | [Acessar](https://droma-133b.onrender.com) |
 | **[CestaON](https://github.com/olucsdn/CestaON)** | PWA para gestão de feiras e compras com inteligência de preços em tempo real | JavaScript, Node.js, WebSockets, Turso LibSQL | — |
-| **[LuquitasGym](https://github.com/olucsdn/LuquitasGym)** | Web App escalável para acompanhamento de treinos e progressão de cargas | JavaScript, Vercel | [Acessar](https://luquitasgym.vercel.app) |
-| **[barber-video](https://github.com/olucsdn/barber-video)** | Website para barbearia com hero em vídeo, galeria interativa e agendamento | HTML, Tailwind CSS, Vite | [Acessar](https://barber-video.vercel.app) |
-| **[2.5d](https://github.com/olucsdn/2.5d)** | Motor e guia para efeitos 2.5D (pseudo-3D) na web com física LERP e transições FLIP | JavaScript, CSS | — |
-| **[GymProgram](https://github.com/olucsdn/GymProgram)** | Sistema orientado a objetos para cadastro de alunos e planos de academia | Java | — |
 | **[lucsdn](https://github.com/olucsdn/lucsdn)** | Portfólio pessoal desenvolvido do zero | HTML, CSS, JavaScript | — |
 
 ---
