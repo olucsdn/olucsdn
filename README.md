@@ -45,14 +45,6 @@ Sou desenvolvedor em formação, residente em **Montes Claros - MG**, construind
 
 ---
 
-## 📊 Estatísticas no GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=olucsdn&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de Lucas Oliveira" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olucsdn&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas por Lucas Oliveira" />
-</p>
-
----
 
 ## 📫 Contato
 
