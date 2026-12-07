@@ -19,7 +19,7 @@ Sou desenvolvedor em formação, residente em **Montes Claros - MG**, construind
 | :--- | :--- | :--- | :--- |
 | **[Droma](https://github.com/olucsdn/Droma)** | Sistema financeiro pessoal completo com assistente de IA (Gemini), PWA e Web Push | PHP, MySQL/TiDB, JavaScript, Gemini AI | [Acessar](https://droma-133b.onrender.com) |
 | **[CestaON](https://github.com/olucsdn/CestaON)** | PWA para gestão de feiras e compras com inteligência de preços em tempo real | JavaScript, Node.js, WebSockets, Turso LibSQL | [Acessar](https://cestaon.onrender.com/) |
-| **[2.5d](https://github.com/olucsdn/2.5d)** | Motor e demonstração de efeitos 2.5D (pseudo-3D) na web com física inercial LERP e transições FLIP | HTML, CSS, JavaScript | — |
+| **[Shikamaru Skill](https://github.com/olucsdn/Shimakaru-Skill)** | Skill de governança e otimização extrema de tokens e contexto para agentes de IA | Markdown, Prompt Engineering, IA | — |
 
 ---
 
