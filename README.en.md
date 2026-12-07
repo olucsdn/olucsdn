@@ -4,9 +4,9 @@
 
 # Hi, I'm Lucas Oliveira 👋
 
-I'm a developer based in **Montes Claros - MG, Brazil**, building practical full-stack web applications while deepening my studies in **Python**.
+I'm a developer based in **Montes Claros - MG, Brazil**, building practical full-stack web applications while deepening my studies in **PHP**.
 
-- 🐍 **Current focus:** Studying **Python** and software engineering best practices
+- 🐘 **Current focus:** Studying **PHP** and software engineering best practices
 - 💻 **Hands-on experience:** Web applications built with **PHP**, **JavaScript**, **HTML/CSS**, **MySQL/SQLite**, and **Java**
 - 🚀 **Goal:** Turning real-world ideas into reliable, secure, and user-friendly software
 - 📍 **Location:** Montes Claros - MG, Brazil
@@ -19,14 +19,13 @@ I'm a developer based in **Montes Claros - MG, Brazil**, building practical full
 | :--- | :--- | :--- | :--- |
 | **[Droma](https://github.com/olucsdn/Droma)** | Full-featured personal finance system with AI assistant (Gemini), PWA, and Web Push | PHP, MySQL/TiDB, JavaScript, Gemini AI | [Live](https://droma-133b.onrender.com) |
 | **[CestaON](https://github.com/olucsdn/CestaON)** | Grocery & market PWA with real-time price intelligence | JavaScript, Node.js, WebSockets, Turso LibSQL | [Live](https://cestaon.onrender.com/) |
-| **[lucsdn](https://github.com/olucsdn/lucsdn)** | Personal portfolio built from scratch | HTML, CSS, JavaScript | — |
+| **[2.5d](https://github.com/olucsdn/2.5d)** | Web 2.5D (pseudo-3D) effects engine and demo with inertial LERP physics and FLIP scroll transitions | HTML, CSS, JavaScript | — |
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
 **Studying & Back-end**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)

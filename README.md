@@ -4,9 +4,9 @@
 
 # Olá, eu sou o Lucas Oliveira 👋
 
-Sou desenvolvedor em formação, residente em **Montes Claros - MG**, construindo projetos web completos e práticos enquanto aprofundo meus estudos em **Python**.
+Sou desenvolvedor em formação, residente em **Montes Claros - MG**, construindo projetos web completos e práticos enquanto aprofundo meus estudos em **PHP**.
 
-- 🐍 **Foco atual:** Estudando **Python** e boas práticas de desenvolvimento
+- 🐘 **Foco atual:** Estudando **PHP** e boas práticas de desenvolvimento
 - 💻 **Experiência prática:** Aplicações web com **PHP**, **JavaScript**, **HTML/CSS**, **MySQL/SQLite** e **Java**
 - 🚀 **Objetivo:** Transformar ideias reais em software funcional, seguro e com boa experiência de uso
 - 📍 **Localização:** Montes Claros - MG, Brasil
@@ -19,14 +19,13 @@ Sou desenvolvedor em formação, residente em **Montes Claros - MG**, construind
 | :--- | :--- | :--- | :--- |
 | **[Droma](https://github.com/olucsdn/Droma)** | Sistema financeiro pessoal completo com assistente de IA (Gemini), PWA e Web Push | PHP, MySQL/TiDB, JavaScript, Gemini AI | [Acessar](https://droma-133b.onrender.com) |
 | **[CestaON](https://github.com/olucsdn/CestaON)** | PWA para gestão de feiras e compras com inteligência de preços em tempo real | JavaScript, Node.js, WebSockets, Turso LibSQL | [Acessar](https://cestaon.onrender.com/) |
-| **[lucsdn](https://github.com/olucsdn/lucsdn)** | Portfólio pessoal desenvolvido do zero | HTML, CSS, JavaScript | — |
+| **[2.5d](https://github.com/olucsdn/2.5d)** | Motor e demonstração de efeitos 2.5D (pseudo-3D) na web com física inercial LERP e transições FLIP | HTML, CSS, JavaScript | — |
 
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
 
 **Estudando & Back-end**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
